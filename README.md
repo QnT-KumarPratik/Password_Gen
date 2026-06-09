@@ -1,20 +1,44 @@
 # Password_Gen
-A simple Python based password generator 
 
-# What we offer
-1. Normal.py
-- A simple script which relies on python's built in modules to generate your passwords
-- No need to go hunting for dependencies for just making a simple password
+A simple Python-based deterministic password generator.
 
-2. Adv/ Crpto.py
-- A bit more advanced password generator which relies on cryptogrpahy module of python
-- Also uses pyperclip to directly copy the password to your clipboard
+---
 
-3.  Adv/ Argon.py
-- Uses argon2-cffi
-- Slightly heavier but more capable password generator
-- **Warning**: this may require system libs depending on OS
+## 🔐 What we offer
 
-# Note
-* Please read the docs associated with the advanced programs for more details
-* Before running any adv program ensure you have all the dependencies installed
+### 🟢 Normal.py
+A simple script that relies only on Python built-in modules to generate passwords.
+
+- No external dependencies required
+- Lightweight and portable
+- Ideal for basic use cases
+
+---
+
+### 🟡 Adv/Crypto.py
+A more advanced password generator using the `cryptography` library.
+
+- Uses PBKDF2-based key derivation
+- Optionally copies password to clipboard using `pyperclip`
+- More secure than the basic version
+
+---
+
+### 🔴 Adv/Argon.py
+Uses `argon2-cffi` for memory-hard password generation.
+
+- Stronger resistance against brute-force attacks
+- Heavier dependency requirements
+- May require system-level libraries depending on OS
+
+---
+
+## ⚠️ Note
+
+- Please refer to the documentation inside each advanced module for setup details.
+- Before running any advanced script, ensure all dependencies are installed using the appropriate `requirements.txt` file.
+
+Example:
+```bash
+pip install -r requirements-crypto.txt
+```
